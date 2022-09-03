@@ -18,6 +18,7 @@
 
 - Used `-Os` flag for compilation.
 - Benchmarks generated using [MLonMCU](https://github.com/tum-ei-eda/mlonmcu) deployment tool with minimal efforts.
+- Memory metrics are reported in Bytes
 
 ### Frameworks
 
