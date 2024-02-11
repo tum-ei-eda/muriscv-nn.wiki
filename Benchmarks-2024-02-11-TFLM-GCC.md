@@ -52,17 +52,17 @@
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Kernels    | Mode | Arch | Auto-Vectorization |
 | -----------------:|-----------------:| ----------------:| ----:|  --------- | ---- | ---- | -------------------|
-| `174698646` ( 0.1x ) | `132407` ( 0.878 ) | `36204` ( 1.0 ) | 0 | TFLM | Reference | RV32GC | - |
-| `174698646` ( 0.1x ) | `132413` ( 0.878 ) | `36204` ( 1.0 ) | 128 | TFLM | Reference | RV32GCV | Loop+SLP |
-| `174698646` ( 0.1x ) | `132413` ( 0.878 ) | `36204` ( 1.0 ) | 1024 | TFLM | Reference | RV32GCV | Loop+SLP |
-| `157549999` ( 0.1x ) | `144774` ( 0.96 ) | `36148` ( 0.998 ) | 0 | TFLM | Reference | RV32GCP | - |
-| `16644695` ( **Baseline** ) | `150798` ( **Baseline** ) | `36212` ( **Baseline** ) | 0 | muRISCV-NN | Scalar | RV32GC | - |
-| `16644695` ( 1.0x ) | `150804` ( 1.0 ) | `36212` ( 1.0 ) | 128 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
-| `16644695` ( 1.0x ) | `150804` ( 1.0 ) | `36212` ( 1.0 ) | 1024 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
-| `7002129` ( 2.4x ) | `151322` ( 1.003 ) | `36212` ( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
-| `2571441` ( 6.5x ) | `151322` ( 1.003 ) | `36212` ( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
-| `13498251` ( 1.2x ) | `162366` ( 1.077 ) | `36156` ( 0.998 ) | 0 | muRISCV-NN | Scalar | RV32GCP | - |
-| `15939667` ( 1.0x ) | `164764` ( 1.093 ) | `36156` ( 0.998 ) | 0 | muRISCV-NN | Packed | RV32GCP | - |
+| `174698646` <br>( 0.1x ) | `132407` <br>( 0.878 ) | `36204` <br>( 1.0 ) | 0 | TFLM | Reference | RV32GC | - |
+| `174698646` <br>( 0.1x ) | `132413` <br>( 0.878 ) | `36204` <br>( 1.0 ) | 128 | TFLM | Reference | RV32GCV | Loop+SLP |
+| `174698646` <br>( 0.1x ) | `132413` <br>( 0.878 ) | `36204` <br>( 1.0 ) | 1024 | TFLM | Reference | RV32GCV | Loop+SLP |
+| `157549999` <br>( 0.1x ) | `144774` <br>( 0.96 ) | `36148` <br>( 0.998 ) | 0 | TFLM | Reference | RV32GCP | - |
+| `16644695` <br>( **Baseline** ) | `150798` <br>( **Baseline** ) | `36212` <br>( **Baseline** ) | 0 | muRISCV-NN | Scalar | RV32GC | - |
+| `16644695` <br>( 1.0x ) | `150804` <br>( 1.0 ) | `36212` <br>( 1.0 ) | 128 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
+| `16644695` <br>( 1.0x ) | `150804` <br>( 1.0 ) | `36212` <br>( 1.0 ) | 1024 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
+| `7002129` <br>( 2.4x ) | `151322` <br>( 1.003 ) | `36212` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
+| `2571441` <br>( 6.5x ) | `151322` <br>( 1.003 ) | `36212` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
+| `13498251` <br>( 1.2x ) | `162366` <br>( 1.077 ) | `36156` <br>( 0.998 ) | 0 | muRISCV-NN | Scalar | RV32GCP | - |
+| `15939667` <br>( 1.0x ) | `164764` <br>( 1.093 ) | `36156` <br>( 0.998 ) | 0 | muRISCV-NN | Packed | RV32GCP | - |
 
 
 ### Image Classification (`resnet`)
