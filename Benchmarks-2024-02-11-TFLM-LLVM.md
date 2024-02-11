@@ -61,6 +61,9 @@
 | `6656543` <br>( 2.3x ) | `169584` <br>( 0.998 ) | `36124` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
 | `2530451` <br>( 6.1x ) | `169584` <br>( 0.998 ) | `36124` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
 
+#### Notes
+- LLVM's AutoVectorizer (Scalar mode) outperforms muRISCV-NN (Vector mode) for VLEN=128 with 
+- Check for different VLENs! (256,512,2048)
 
 ### Image Classification (`resnet`)
 
@@ -89,6 +92,10 @@
 | `591772` <br>( 3.1x ) | `346750` <br>( 1.0 ) | `19376` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
 | `418324` <br>( 4.4x ) | `346750` <br>( 1.0 ) | `19376` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
 
+#### Notes
+- LLVM's AutoVectorizer (Scalar mode) outperforms muRISCV-NN (Vector mode) for VLEN=1024 with 
+- Check for different VLENs! (256,512,2048)
+- Even for TFLM reference kernels auto-vectorization is very effective!
 
 ### Visual Wake Words (`vww`)
 
@@ -104,6 +111,8 @@
 | `10339644` <br>( 4.5x ) | `443336` <br>( 0.999 ) | `134452` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
 
 
+#### Notes
+- See aww!
 
 
 
