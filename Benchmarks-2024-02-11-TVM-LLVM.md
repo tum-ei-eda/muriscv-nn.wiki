@@ -70,6 +70,11 @@
 | `7407276` <br>( 2.1x ) | `90216` <br>( 0.997 ) | `23676` <br>( 1.232 ) | 128 |  NHWC | muRISCV-NN | Vector | RV32GCV | - |
 | `3759264` <br>( 4.2x ) | `90216` <br>( 0.997 ) | `23676` <br>( 1.232 ) | 1024 |  NHWC | muRISCV-NN | Vector | RV32GCV | - |
 
+#### Notes
+- TVM Fallback kernels can be vectoried easily with LLVM
+- Autotuning + NCHW layout + AutoVectorizer may outperform muRISCV-NN (especially for small VLENs)
+- Tuned results could even be more drastically (Tuned on old TVM version and without auto-vectorizer! TODO: replace)
+- Autotuned is sometimes worse than Fallback!
 
 ### Image Classification (`resnet`)
 
@@ -116,6 +121,8 @@
 | `639280` <br>( 3.0x ) | `315740` <br>( 1.0 ) | `4772` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Vector | RV32GCV | - |
 | `465832` <br>( 4.1x ) | `315740` <br>( 1.0 ) | `4772` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Vector | RV32GCV | - |
 
+#### Notes
+- For DNNs muRISCV-NN (Vector mode) can often outperform TVM (Fallback/Tuned) + AutoVectorizer
 
 ### Visual Wake Words (`vww`)
 
@@ -138,11 +145,6 @@
 | `14888471` <br>( 3.1x ) | `327722` <br>( 1.013 ) | `85664` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
 | `21141100` <br>( 2.2x ) | `324316` <br>( 1.002 ) | `85664` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Vector | RV32GCV | - |
 | `10453920` <br>( 4.5x ) | `324314` <br>( 1.002 ) | `85664` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Vector | RV32GCV | - |
-
-
-
-
-
 
 ## Original data
 
