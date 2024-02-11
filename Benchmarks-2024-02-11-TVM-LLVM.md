@@ -64,7 +64,7 @@
 | `3881984` <br>( 4.0x ) | `106776` <br>( 1.18 ) | `51336` <br>( 2.672 ) | 1024 |  NCHW | TVM | Autotuned | RV32GCV | Loop+SLP |
 | `9565134` <br>( 1.6x ) | `104544` <br>( 1.155 ) | `59508` <br>( 3.097 ) | 128 |  NHWC | TVM | Autotuned | RV32GCV | Loop+SLP |
 | `6683403` <br>( 2.3x ) | `104544` <br>( 1.155 ) | `59508` <br>( 3.097 ) | 1024 |  NHWC | TVM | Autotuned | RV32GCV | Loop+SLP |
-| `15615223` <br>( **Baseline** ) | `90510` <br>( **Baseline** ) | `19212` <br>( **Baseline** ) | 0 |  NHWC | muRISCV-NN | Scalar | RV32GC | - |
+| `15615223` <br>( **Base** ) | `90510` <br>( **Base** ) | `19212` <br>( **Base** ) | 0 |  NHWC | muRISCV-NN | Scalar | RV32GC | - |
 | `6838468` <br>( 2.3x ) | `93734` <br>( 1.036 ) | `19212` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
 | `5367941` <br>( 2.9x ) | `93734` <br>( 1.036 ) | `19212` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
 | `7407276` <br>( 2.1x ) | `90216` <br>( 0.997 ) | `23676` <br>( 1.232 ) | 128 |  NHWC | muRISCV-NN | Vector | RV32GCV | - |
