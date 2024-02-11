@@ -64,6 +64,10 @@
 | `13498251` <br>( 1.2x ) | `162366` <br>( 1.077 ) | `36156` <br>( 0.998 ) | 0 | muRISCV-NN | Scalar | RV32GCP | - |
 | `15939667` <br>( 1.0x ) | `164764` <br>( 1.093 ) | `36156` <br>( 0.998 ) | 0 | muRISCV-NN | Packed | RV32GCP | - |
 
+#### Notes
+- TFLM Reference kernels perform extremely bad with GCC (LLVM is more than 2-4x faster here)
+- AutoVectorization disabled in GCC? (Check MLonMCU config!)
+- Packed muRISC-V kernels have little speedup (1-1.2x) for CNNs (Even Scalar + RVP GCC performs better..., DNNs are fine)
 
 ### Image Classification (`resnet`)
 
