@@ -58,8 +58,8 @@
 | `15553945` <br>( **Base** ) | `169998` <br>( **Base** ) | `36124` <br>( **Base** ) | 0 | muRISCV-NN | Scalar | RV32GC | - |
 | `6139966` <br>( 2.5x ) | `181260` <br>( 1.066 ) | `36132` <br>( 1.0 ) | 128 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
 | `4316927` <br>( 3.6x ) | `181260` <br>( 1.066 ) | `36132` <br>( 1.0 ) | 1024 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
-| `6655213` <br>( 2.3x ) | `170126` <br>( 1.001 ) | `36124` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
-| `2528965` <br>( 6.2x ) | `170126` <br>( 1.001 ) | `36124` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
+| `4382758` <br>( 3.5x ) | `170064` <br>( 1.0 ) | `36124` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
+| `2399230` <br>( 6.5x ) | `170064` <br>( 1.0 ) | `36124` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
 
 
 ### Image Classification (`resnet`)
@@ -72,8 +72,8 @@
 | `58388361` <br>( **Base** ) | `203824` <br>( **Base** ) | `68888` <br>( **Base** ) | 0 | muRISCV-NN | Scalar | RV32GC | - |
 | `28231465` <br>( 2.1x ) | `215534` <br>( 1.057 ) | `68896` <br>( 1.0 ) | 128 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
 | `13681070` <br>( 4.3x ) | `215534` <br>( 1.057 ) | `68896` <br>( 1.0 ) | 1024 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
-| `27961822` <br>( 2.1x ) | `204642` <br>( 1.004 ) | `68888` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
-| `8019844` <br>( 7.3x ) | `204642` <br>( 1.004 ) | `68888` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
+| `15880816` <br>( 3.7x ) | `204580` <br>( 1.004 ) | `68888` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
+| `6506518` <br>( 9.0x ) | `204580` <br>( 1.004 ) | `68888` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
 
 
 ### Anomaly Detection (`toycar`)
@@ -86,8 +86,8 @@
 | `1676686` <br>( **Base** ) | `346982` <br>( **Base** ) | `19376` <br>( **Base** ) | 0 | muRISCV-NN | Scalar | RV32GC | - |
 | `578110` <br>( 2.9x ) | `350516` <br>( 1.01 ) | `19376` <br>( 1.0 ) | 128 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
 | `378750` <br>( 4.4x ) | `350516` <br>( 1.01 ) | `19376` <br>( 1.0 ) | 1024 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
-| `571019` <br>( 2.9x ) | `347536` <br>( 1.002 ) | `19376` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
-| `367153` <br>( 4.6x ) | `347536` <br>( 1.002 ) | `19376` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
+| `571020` <br>( 2.9x ) | `347474` <br>( 1.001 ) | `19376` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
+| `367154` <br>( 4.6x ) | `347474` <br>( 1.001 ) | `19376` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
 
 
 ### Visual Wake Words (`vww`)
@@ -100,8 +100,8 @@
 | `46648295` <br>( **Base** ) | `443758` <br>( **Base** ) | `134452` <br>( **Base** ) | 0 | muRISCV-NN | Scalar | RV32GC | - |
 | `19561436` <br>( 2.4x ) | `454956` <br>( 1.025 ) | `134460` <br>( 1.0 ) | 128 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
 | `14765705` <br>( 3.2x ) | `454956` <br>( 1.025 ) | `134460` <br>( 1.0 ) | 1024 | muRISCV-NN | Scalar | RV32GCV | Loop+SLP |
-| `21023495` <br>( 2.2x ) | `443878` <br>( 1.0 ) | `134452` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
-| `10336315` <br>( 4.5x ) | `443878` <br>( 1.0 ) | `134452` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
+| `14562635` <br>( 3.2x ) | `443816` <br>( 1.0 ) | `134452` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV32GCV | - |
+| `9428095` <br>( 4.9x ) | `443816` <br>( 1.0 ) | `134452` <br>( 1.0 ) | 1024 | muRISCV-NN | Vector | RV32GCV | - |
 
 
 
