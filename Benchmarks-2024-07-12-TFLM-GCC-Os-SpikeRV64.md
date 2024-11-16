@@ -100,4 +100,4 @@
 
 ## Original data
 
-Click [here](Benchmarks-2024-07-12-TFLM-GCC-Os.csv) to download the raw files for this benchmark.
+Click [here](Benchmarks-2024-07-12-TFLM-GCC-Os-SpikeRV64.csv) to download the raw files for this benchmark.

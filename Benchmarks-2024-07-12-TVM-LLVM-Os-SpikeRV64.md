@@ -28,7 +28,7 @@
 - MLonMCU : main
 
 
-- TVM :  Nightly Pre-Build 
+- TVM :  Nightly Pre-Build
 
 
 - Spike : 0bc176b3fca43560b9e8586cdbc41cfde073e17a
@@ -124,4 +124,4 @@
 
 ## Original data
 
-Click [here](Benchmarks-2024-07-12-TVM-LLVM-Os.csv) to download the raw files for this benchmark.
+Click [here](Benchmarks-2024-07-12-TVM-LLVM-Os-SpikeRV64.csv) to download the raw files for this benchmark.
