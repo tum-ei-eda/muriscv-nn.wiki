@@ -58,11 +58,11 @@
       <li>GCC</li>
         <ul>
           <li>Os</li>     
-              <h4><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-07-12-TVM-GCC-Os-(RV32)">Spike-RV32</a></h4>
+              <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-07-12-TVM-GCC-Os-(RV32)">Spike-RV32</a></b>
                 <ul>
                   <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-07-12-TVM-GCC-Os-(RV32)#2024-07-12_tvm_tvmaot_gcc_s_spike_rv32-aww">aww</a></li>
                 </ul>
-              <h4><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-07-12-TVM-GCC-Os-(RV64)">Spike-RV64</a></h4>
+              <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-07-12-TVM-GCC-Os-(RV64)">Spike-RV64</a></b>
                 <ul>
                   <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-07-12-TVM-GCC-Os-(RV64)#2024-07-12_tvm_tvmaot_gcc_s_spike_rv64-aww">aww</a></li>
                   <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-07-12-TVM-GCC-Os-(RV64)#2024-07-12_tvm_tvmaot_gcc_s_spike_rv64-vww">vww</a></li>
