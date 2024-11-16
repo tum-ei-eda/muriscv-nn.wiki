@@ -1,0 +1,47 @@
+<details>
+  <summary><b>2024-11-15</b></summary>
+
+<ul>
+  <li>TFLM
+  <ul>
+  <li>tflmi</li>
+    <ul>
+      <li>LLVM</li>
+        <ul>
+          <li>Spike-RV32</li>
+          <li>Spike-RV64</li>
+        </ul>
+      <li>GCC</li>
+       <ul>
+          <li>Spike-RV32</li>
+          <li>Spike-RV64</li>
+       </ul>
+    </ul>
+    </ul>
+</li>
+  <li>TVM
+    <ul>
+    <li>tvmaotplus</li>
+    <ul>
+      <li>LLVM</li>
+        <ul>
+          <li>Spike-RV32</li>
+          <li>Spike-RV64</li>
+        </ul>
+      <li>GCC</li>
+       <ul>
+          <li>Os</li>
+          <ul>
+          <li>Spike-RV32</li>
+          <ul>
+            <li>aww</li>
+          </ul>
+          <li>![Spike-RV64](bla)</li>
+          </ul>
+       </ul>
+    </ul>
+    </ul>
+</li>
+</ul>
+
+</details>
