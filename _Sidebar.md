@@ -1,4 +1,59 @@
 <details open>
+  <summary><b>2024-11-17</b></summary>
+  <ul>
+    <li>TFLM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-GCC-Os-SpikeRV32">SpikeRV32</a></b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-GCC-Os-SpikeRV32#20241117-tflm-tflmi-gcc-os-spikerv32-aww">aww</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-GCC-Os-SpikeRV32#20241117-tflm-tflmi-gcc-os-spikerv32-resnet">resnet</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-GCC-Os-SpikeRV32#20241117-tflm-tflmi-gcc-os-spikerv32-toycar">toycar</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-GCC-Os-SpikeRV32#20241117-tflm-tflmi-gcc-os-spikerv32-vww">vww</a></li>
+        </ul>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-LLVM-Os-SpikeRV32">SpikeRV32</a></b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-LLVM-Os-SpikeRV32#20241117-tflm-tflmi-llvm-os-spikerv32-aww">aww</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-LLVM-Os-SpikeRV32#20241117-tflm-tflmi-llvm-os-spikerv32-resnet">resnet</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-LLVM-Os-SpikeRV32#20241117-tflm-tflmi-llvm-os-spikerv32-toycar">toycar</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TFLM-LLVM-Os-SpikeRV32#20241117-tflm-tflmi-llvm-os-spikerv32-vww">vww</a></li>
+        </ul>
+      </ul>
+    </ul>
+    <li>TVM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-GCC-Os-SpikeRV32">SpikeRV32</a></b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-GCC-Os-SpikeRV32#20241117-tvm-tvmaot-gcc-os-spikerv32-aww">aww</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-GCC-Os-SpikeRV32#20241117-tvm-tvmaot-gcc-os-spikerv32-resnet">resnet</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-GCC-Os-SpikeRV32#20241117-tvm-tvmaot-gcc-os-spikerv32-toycar">toycar</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-GCC-Os-SpikeRV32#20241117-tvm-tvmaot-gcc-os-spikerv32-vww">vww</a></li>
+        </ul>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-LLVM-Os-SpikeRV32">SpikeRV32</a></b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-LLVM-Os-SpikeRV32#20241117-tvm-tvmaot-llvm-os-spikerv32-aww">aww</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-LLVM-Os-SpikeRV32#20241117-tvm-tvmaot-llvm-os-spikerv32-resnet">resnet</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-LLVM-Os-SpikeRV32#20241117-tvm-tvmaot-llvm-os-spikerv32-toycar">toycar</a></li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-17-TVM-LLVM-Os-SpikeRV32#20241117-tvm-tvmaot-llvm-os-spikerv32-vww">vww</a></li>
+        </ul>
+      </ul>
+    </ul>
+  </ul>
+</details>
+<details>
   <summary><b>2024-07-12</b></summary>
   <ul>
     <li>TFLM</li>
