@@ -49,6 +49,7 @@
 ## Results (Framework: tvm, Backend: tvmaot, Toolchain: gcc, Flags: -Os)
 
 
+<a name="20240712-tvm-tvmaot-gcc-os-spikerv64-aww"></a>
 ### Audio Wake Words (`aww`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Layout |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
@@ -66,6 +67,7 @@
 | `5960146` <br>( 3.1x ) | `82442` <br>( 1.009 ) | `25544` <br>( 1.212 ) | 128 |  NHWC | muRISCV-NN | Vector | RV64GCV | False | - |
 
 
+<a name="20240712-tvm-tvmaot-gcc-os-spikerv64-resnet"></a>
 ### Image Classification (`resnet`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Layout |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
@@ -83,6 +85,7 @@
 | `15638544` <br>( 5.7x ) | `131354` <br>( 1.009 ) | `57384` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Vector | RV64GCV | False | - |
 
 
+<a name="20240712-tvm-tvmaot-gcc-os-spikerv64-toycar"></a>
 ### Anomaly Detection (`toycar`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Layout |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
@@ -100,6 +103,7 @@
 | `626252` <br>( 3.2x ) | `311126` <br>( 1.001 ) | `6640` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Vector | RV64GCV | False | - |
 
 
+<a name="20240712-tvm-tvmaot-gcc-os-spikerv64-vww"></a>
 ### Visual Wake Words (`vww`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Layout |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |

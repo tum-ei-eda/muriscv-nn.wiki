@@ -49,6 +49,7 @@
 ## Results (Framework: tflm, Backend: tflmi, Toolchain: llvm, Flags: -Os)
 
 
+<a name="20240712-tflm-tflmi-llvm-os-spikerv64-aww"></a>
 ### Audio Wake Words (`aww`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
@@ -60,6 +61,7 @@
 | `4075836` <br>( 3.6x ) | `165578` <br>( 1.004 ) | `38368` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV64GCV | 0 | - |
 
 
+<a name="20240712-tflm-tflmi-llvm-os-spikerv64-resnet"></a>
 ### Image Classification (`resnet`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
@@ -71,6 +73,7 @@
 | `15253027` <br>( 3.7x ) | `200146` <br>( 1.007 ) | `71136` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV64GCV | 0 | - |
 
 
+<a name="20240712-tflm-tflmi-llvm-os-spikerv64-toycar"></a>
 ### Anomaly Detection (`toycar`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
@@ -82,6 +85,7 @@
 | `585725` <br>( 2.8x ) | `344156` <br>( 1.002 ) | `21472` <br>( 1.0 ) | 128 | muRISCV-NN | Vector | RV64GCV | 0 | - |
 
 
+<a name="20240712-tflm-tflmi-llvm-os-spikerv64-vww"></a>
 ### Visual Wake Words (`vww`)
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
