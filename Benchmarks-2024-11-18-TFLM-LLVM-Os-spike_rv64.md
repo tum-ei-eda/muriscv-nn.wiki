@@ -172,4 +172,4 @@
 
 ## Original data
 
-Click [here](Benchmarks-2024-11-18-TFLM-LLVM-Os-SpikeRV64.csv) to download the raw files for this benchmark.
+Click [here](Benchmarks-2024-11-18-TFLM-LLVM-Os-spike_rv64.csv) to download the raw files for this benchmark.
