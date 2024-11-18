@@ -27,7 +27,7 @@
 
 ### Frameworks
 
-- MLonMCU : `main`
+- MLonMCU : `develop`
 
 
 - TVM : ` Nightly Pre-Build `
@@ -89,17 +89,17 @@
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Layout |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
 | -----------------:|-----------------:| ----------------:| ----:|  ------ |  --------- | ---- | ---- | ---- | -------------------|
-| `130956119` <br>( 0.7x ) | `211420` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 0 |  NCHW | TVM | Fallback | RV64GC | 0 | - |
+| `130956119` <br>( 0.7x ) | `211422` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 0 |  NCHW | TVM | Fallback | RV64GC | 0 | - |
 | `129273011` <br>( 0.7x ) | `202038` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 0 |  NHWC | TVM | Fallback | RV64GC | 0 | - |
 | `130928720` <br>( 0.7x ) | `211412` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 128 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `130928720` <br>( 0.7x ) | `211414` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 256 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `130928720` <br>( 0.7x ) | `211410` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 512 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `130928720` <br>( 0.7x ) | `211412` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 1024 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
+| `130928720` <br>( 0.7x ) | `211414` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 512 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
+| `130928720` <br>( 0.7x ) | `211414` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 1024 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `130928720` <br>( 0.7x ) | `211412` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 2048 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `130928720` <br>( 0.7x ) | `211412` <br>( 1.642 ) | `110232` <br>( 1.921 ) | 4096 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `129273005` <br>( 0.7x ) | `202036` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 128 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
+| `129273005` <br>( 0.7x ) | `202040` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 128 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `129273005` <br>( 0.7x ) | `202038` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 256 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `129273005` <br>( 0.7x ) | `202040` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 512 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
+| `129273005` <br>( 0.7x ) | `202036` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 512 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `129273005` <br>( 0.7x ) | `202038` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 1024 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `129273005` <br>( 0.7x ) | `202038` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 2048 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `129273005` <br>( 0.7x ) | `202038` <br>( 1.569 ) | `110232` <br>( 1.921 ) | 4096 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
@@ -138,16 +138,16 @@
 | `3127410` <br>( 0.6x ) | `574406` <br>( 1.858 ) | `7408` <br>( 1.121 ) | 1024 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `3127410` <br>( 0.6x ) | `574406` <br>( 1.858 ) | `7408` <br>( 1.121 ) | 2048 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `3127410` <br>( 0.6x ) | `574406` <br>( 1.858 ) | `7408` <br>( 1.121 ) | 4096 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `1995047` <br>( **Base** ) | `309168` <br>( **Base** ) | `6608` <br>( **Base** ) | 0 |  NHWC | muRISCV-NN | Scalar | RV64GC | 0 | - |
+| `1995049` <br>( **Base** ) | `309174` <br>( **Base** ) | `6608` <br>( **Base** ) | 0 |  NHWC | muRISCV-NN | Scalar | RV64GC | 0 | - |
 | `1995049` <br>( 1.0x ) | `309174` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
 | `1995049` <br>( 1.0x ) | `309174` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
-| `1995049` <br>( 1.0x ) | `309174` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
+| `1995047` <br>( 1.0x ) | `309168` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
 | `1995049` <br>( 1.0x ) | `309174` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
-| `1995047` <br>( 1.0x ) | `309168` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 2048 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
+| `1995049` <br>( 1.0x ) | `309174` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 2048 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
 | `1995049` <br>( 1.0x ) | `309174` <br>( 1.0 ) | `6608` <br>( 1.0 ) | 4096 |  NHWC | muRISCV-NN | Scalar | RV64GCV | 0 | Loop+SLP |
 | `626638` <br>( 3.2x ) | `310152` <br>( 1.003 ) | `6608` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Vector | RV64GCV | 0 | - |
 | `508268` <br>( 3.9x ) | `310146` <br>( 1.003 ) | `6608` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Vector | RV64GCV | 0 | - |
-| `449084` <br>( 4.4x ) | `310146` <br>( 1.003 ) | `6608` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Vector | RV64GCV | 0 | - |
+| `449086` <br>( 4.4x ) | `310152` <br>( 1.003 ) | `6608` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Vector | RV64GCV | 0 | - |
 | `419830` <br>( 4.8x ) | `310152` <br>( 1.003 ) | `6608` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Vector | RV64GCV | 0 | - |
 | `416146` <br>( 4.8x ) | `310152` <br>( 1.003 ) | `6608` <br>( 1.0 ) | 2048 |  NHWC | muRISCV-NN | Vector | RV64GCV | 0 | - |
 | `414262` <br>( 4.8x ) | `310152` <br>( 1.003 ) | `6608` <br>( 1.0 ) | 4096 |  NHWC | muRISCV-NN | Vector | RV64GCV | 0 | - |
@@ -159,13 +159,13 @@
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Layout |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
 | -----------------:|-----------------:| ----------------:| ----:|  ------ |  --------- | ---- | ---- | ---- | -------------------|
-| `82298726` <br>( 0.7x ) | `535008` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 0 |  NCHW | TVM | Fallback | RV64GC | 0 | - |
+| `82298726` <br>( 0.7x ) | `535006` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 0 |  NCHW | TVM | Fallback | RV64GC | 0 | - |
 | `89553682` <br>( 0.6x ) | `514420` <br>( 1.644 ) | `182832` <br>( 2.089 ) | 0 |  NHWC | TVM | Fallback | RV64GC | 0 | - |
 | `82349733` <br>( 0.7x ) | `535046` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 128 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `82349733` <br>( 0.7x ) | `535046` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 256 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `82349733` <br>( 0.7x ) | `535046` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 512 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
+| `82349733` <br>( 0.7x ) | `535048` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 256 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
+| `82349733` <br>( 0.7x ) | `535048` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 512 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `82349733` <br>( 0.7x ) | `535046` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 1024 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
-| `82349733` <br>( 0.7x ) | `535046` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 2048 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
+| `82349733` <br>( 0.7x ) | `535048` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 2048 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `82349733` <br>( 0.7x ) | `535048` <br>( 1.709 ) | `182832` <br>( 2.089 ) | 4096 |  NCHW | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `89553682` <br>( 0.6x ) | `514420` <br>( 1.644 ) | `182832` <br>( 2.089 ) | 128 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |
 | `89553682` <br>( 0.6x ) | `514420` <br>( 1.644 ) | `182832` <br>( 2.089 ) | 256 |  NHWC | TVM | Fallback | RV64GCV | 0 | Loop+SLP |

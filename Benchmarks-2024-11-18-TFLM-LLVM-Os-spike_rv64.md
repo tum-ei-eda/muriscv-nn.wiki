@@ -31,7 +31,7 @@
 
 ### Frameworks
 
-- MLonMCU : `main`
+- MLonMCU : `develop`
 
 - TFLM :  `8eb6b23de4470d6a8da3131650d6a67514dfa130`
 
