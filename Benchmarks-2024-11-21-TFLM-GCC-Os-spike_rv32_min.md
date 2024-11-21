@@ -3,6 +3,10 @@
 ### Simulator
 
 
+- Spike ([`riscv-isa-sim `](https://github.com/riscv-software-src/riscv-isa-sim)) (ISS, CPI=1)
+  - Spike : `0bc176b3fca43560b9e8586cdbc41cfde073e17a`
+  - Spike PK : `7e9b671c0415dfd7b562ac934feb9380075d4aa2`
+
 
 ### Toolchains
 

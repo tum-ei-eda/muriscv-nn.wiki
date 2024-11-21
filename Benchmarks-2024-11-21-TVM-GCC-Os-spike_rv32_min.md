@@ -3,6 +3,10 @@
 ### Simulator
 
 
+- Spike ([`riscv-isa-sim `](https://github.com/riscv-software-src/riscv-isa-sim)) (ISS, CPI=1)
+  - Spike : `0bc176b3fca43560b9e8586cdbc41cfde073e17a`
+  - Spike PK : `7e9b671c0415dfd7b562ac934feb9380075d4aa2`
+
 
 ### Toolchains
 
@@ -151,16 +155,16 @@
 | `1820395` <br>( **Base** ) | `340692` <br>( **Base** ) | `4748` <br>( **Base** ) | 0 |  NHWC | muRISCV-NN | Scalar | RV32IM | 0 | - |
 | `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 0 |  NHWC | muRISCV-NN | Vector (Portable) | RV32IM | 0 | - |
 | `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
-| `1820393` <br>( 1.0x ) | `340684` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
-| `1820393` <br>( 1.0x ) | `340684` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
+| `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
+| `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 2048 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
-| `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 4096 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
+| `1820393` <br>( 1.0x ) | `340684` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 4096 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `632700` <br>( 2.9x ) | `341876` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
-| `514334` <br>( 3.5x ) | `341884` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
-| `455150` <br>( 4.0x ) | `341884` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
+| `514332` <br>( 3.5x ) | `341876` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
+| `455148` <br>( 4.0x ) | `341876` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
 | `425894` <br>( 4.3x ) | `341884` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 1024 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
-| `422210` <br>( 4.3x ) | `341884` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 2048 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
+| `422208` <br>( 4.3x ) | `341876` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 2048 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
 | `420324` <br>( 4.3x ) | `341876` <br>( 1.003 ) | `4748` <br>( 1.0 ) | 4096 |  NHWC | muRISCV-NN | Vector | RV32IM_ZVE64X | 0 | - |
 | `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Vector (Portable) | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `1820395` <br>( 1.0x ) | `340692` <br>( 1.0 ) | `4748` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Vector (Portable) | RV32IM_ZVE64X | 0 | Loop+SLP |
