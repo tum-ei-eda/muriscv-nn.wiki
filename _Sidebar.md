@@ -1,4 +1,59 @@
 <details open>
+  <summary><b>2024-11-21</b></summary>
+  <ul>
+    <li>TFLM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-GCC-Os-spike_rv32_min#20241121-tflm-tflmi-gcc-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-GCC-Os-spike_rv32_min#20241121-tflm-tflmi-gcc-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-GCC-Os-spike_rv32_min#20241121-tflm-tflmi-gcc-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-GCC-Os-spike_rv32_min#20241121-tflm-tflmi-gcc-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-LLVM-Os-spike_rv32_min#20241121-tflm-tflmi-llvm-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-LLVM-Os-spike_rv32_min#20241121-tflm-tflmi-llvm-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-LLVM-Os-spike_rv32_min#20241121-tflm-tflmi-llvm-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TFLM-LLVM-Os-spike_rv32_min#20241121-tflm-tflmi-llvm-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+      </ul>
+    </ul>
+    <li>TVM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-GCC-Os-spike_rv32_min#20241121-tvm-tvmaot-gcc-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-GCC-Os-spike_rv32_min#20241121-tvm-tvmaot-gcc-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-GCC-Os-spike_rv32_min#20241121-tvm-tvmaot-gcc-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-GCC-Os-spike_rv32_min#20241121-tvm-tvmaot-gcc-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-LLVM-Os-spike_rv32_min#20241121-tvm-tvmaot-llvm-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-LLVM-Os-spike_rv32_min#20241121-tvm-tvmaot-llvm-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-LLVM-Os-spike_rv32_min#20241121-tvm-tvmaot-llvm-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-21-TVM-LLVM-Os-spike_rv32_min#20241121-tvm-tvmaot-llvm-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+      </ul>
+    </ul>
+  </ul>
+</details>
+<details>
   <summary><b>2024-11-19</b></summary>
   <ul>
     <li>TFLM</li>
