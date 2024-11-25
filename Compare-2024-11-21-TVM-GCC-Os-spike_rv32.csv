@@ -1,0 +1,273 @@
+Framework,Toolchain,Optimize,Target,Backend,Model,VLEN,Layout,Kernels,Mode,Arch,Unroll,AutoVectorize,Metric,Value (B),Value (C1),Value (C1) [rel.],Value (C2),Value (C2) [rel.]
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NCHW,TVM,Fallback,RV32GC,0,-,Run Cycles,31536156.0,31536156.0,1.0,31536156.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NHWC,TVM,Fallback,RV32GC,0,-,Run Cycles,29578400.0,29578400.0,1.0,29578400.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,31528952.0,31528952.0,1.0,31528952.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,31528952.0,31528952.0,1.0,31528952.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,31528952.0,31528952.0,1.0,31528952.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,31528952.0,31528952.0,1.0,31528952.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,31528952.0,31528952.0,1.0,31528952.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,31528952.0,31528952.0,1.0,31528952.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,29578396.0,29578396.0,1.0,29578396.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,29578396.0,29578396.0,1.0,29578396.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,29578396.0,29578396.0,1.0,29578396.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,29578396.0,29578396.0,1.0,29578396.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,29578396.0,29578396.0,1.0,29578396.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,29578396.0,29578396.0,1.0,29578396.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,Run Cycles,16864600.0,16864600.0,1.0,16864600.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,Run Cycles,16729837.0,16729837.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,16864600.0,16864600.0,1.0,16864600.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,16864600.0,16864600.0,1.0,16864600.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,16864600.0,16864600.0,1.0,16864600.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,16864600.0,16864600.0,1.0,16864600.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,16864600.0,16864600.0,1.0,16864600.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,16864600.0,16864600.0,1.0,16864600.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,5986530.0,5986530.0,1.0,5986530.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,4841418.0,4841418.0,1.0,4841418.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,4273754.0,4273754.0,1.0,4273754.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,4232042.0,4232042.0,1.0,4232042.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,4232042.0,4232042.0,1.0,4232042.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,4235431.0,4235431.0,1.0,4235431.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,16729837.0,16729837.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,16729837.0,16729837.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,16729837.0,16729837.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,16729837.0,16729837.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,16729837.0,16729837.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,16729837.0,16729837.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NCHW,TVM,Fallback,RV32GC,0,-,Run Cycles,132014110.0,132014110.0,1.0,132014110.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NHWC,TVM,Fallback,RV32GC,0,-,Run Cycles,115762184.0,115762184.0,1.0,115762184.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,132147480.0,132147480.0,1.0,132147480.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,132147480.0,132147480.0,1.0,132147480.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,132147480.0,132147480.0,1.0,132147480.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,132147480.0,132147480.0,1.0,132147480.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,132147480.0,132147480.0,1.0,132147480.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,132147480.0,132147480.0,1.0,132147480.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,115762180.0,115762180.0,1.0,115762180.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,115762180.0,115762180.0,1.0,115762180.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,115762180.0,115762180.0,1.0,115762180.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,115762180.0,115762180.0,1.0,115762180.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,115762180.0,115762180.0,1.0,115762180.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,115762180.0,115762180.0,1.0,115762180.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,Run Cycles,81013970.0,81013970.0,1.0,81013970.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,Run Cycles,78471430.0,78471430.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,81013970.0,81013970.0,1.0,81013970.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,81013970.0,81013970.0,1.0,81013970.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,81013970.0,81013970.0,1.0,81013970.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,81013970.0,81013970.0,1.0,81013970.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,81013970.0,81013970.0,1.0,81013970.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,81013970.0,81013970.0,1.0,81013970.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,15497251.0,15497251.0,1.0,15497251.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,9810243.0,9810243.0,1.0,9810243.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,7216595.0,7216595.0,1.0,7216595.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,5951075.0,5951075.0,1.0,5951075.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,5009384.0,5009384.0,1.0,5009384.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,4758857.0,4758857.0,1.0,4758857.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,78471430.0,78471430.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,78471430.0,78471430.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,78471430.0,78471430.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,78471430.0,78471430.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,78471430.0,78471430.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,78471430.0,78471430.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NCHW,TVM,Fallback,RV32GC,0,-,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NHWC,TVM,Fallback,RV32GC,0,-,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,3225018.0,3225018.0,1.0,3225018.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,Run Cycles,1820393.0,1820393.0,1.0,1820395.0,1.0000011
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,Run Cycles,1820395.0,1820395.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,1820395.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,1820395.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,1820393.0,0.9999989
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,1820395.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820393.0,0.9999989,1820395.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,1820395.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,627566.0,627568.0,1.0000032,627568.0,1.0000032
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,509198.0,509200.0,1.0000039,509200.0,1.0000039
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,450014.0,450016.0,1.0000044,450016.0,1.0000044
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,420760.0,420760.0,1.0,420758.0,0.99999523
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,417074.0,417076.0,1.0000048,417076.0,1.0000048
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,415192.0,415192.0,1.0,415192.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820393.0,0.9999989,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,1820395.0,1820395.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,1820393.0,1820395.0,1.0000011,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NCHW,TVM,Fallback,RV32GC,0,-,Run Cycles,91784260.0,91784260.0,1.0,91784260.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NHWC,TVM,Fallback,RV32GC,0,-,Run Cycles,86081750.0,86081750.0,1.0,86081750.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,91780990.0,91780990.0,1.0,91780990.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,91780990.0,91780990.0,1.0,91780990.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,91780990.0,91780990.0,1.0,91780990.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,91780990.0,91780990.0,1.0,91780990.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,91780990.0,91780990.0,1.0,91780990.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,91780990.0,91780990.0,1.0,91780990.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,86081750.0,86081750.0,1.0,86081750.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,86081750.0,86081750.0,1.0,86081750.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,86081750.0,86081750.0,1.0,86081750.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,86081750.0,86081750.0,1.0,86081750.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,86081750.0,86081750.0,1.0,86081750.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,Run Cycles,86081750.0,86081750.0,1.0,86081750.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,Run Cycles,49806988.0,49806988.0,1.0,49806988.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,Run Cycles,50408856.0,50408856.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,49806988.0,49806988.0,1.0,49806988.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,49806988.0,49806988.0,1.0,49806988.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,49806988.0,49806988.0,1.0,49806988.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,49806988.0,49806988.0,1.0,49806988.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,49806988.0,49806988.0,1.0,49806988.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,Run Cycles,49806988.0,49806988.0,1.0,49806988.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,13603264.0,13603264.0,1.0,13603264.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,10274636.0,10274636.0,1.0,10274636.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,8985514.0,8985514.0,1.0,8985514.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,8481015.0,8481015.0,1.0,8481015.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,8432401.0,8432401.0,1.0,8432401.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,Run Cycles,8435790.0,8435790.0,1.0,8435790.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,50408856.0,50408856.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,50408856.0,50408856.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,50408856.0,50408856.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,50408856.0,50408856.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,50408856.0,50408856.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,Run Cycles,50408856.0,50408856.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NCHW,TVM,Fallback,RV32GC,0,-,ROM code,50950.0,50950.0,1.0,50950.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NHWC,TVM,Fallback,RV32GC,0,-,ROM code,45028.0,45028.0,1.0,45028.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,50926.0,50926.0,1.0,50926.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,50926.0,50926.0,1.0,50926.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,50926.0,50926.0,1.0,50926.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,50926.0,50926.0,1.0,50926.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,50926.0,50926.0,1.0,50926.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,50926.0,50926.0,1.0,50926.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,45028.0,45028.0,1.0,45028.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,45028.0,45028.0,1.0,45028.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,45028.0,45028.0,1.0,45028.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,45028.0,45028.0,1.0,45028.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,45028.0,45028.0,1.0,45028.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,45028.0,45028.0,1.0,45028.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,ROM code,48234.0,48234.0,1.0,48234.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,ROM code,48044.0,48044.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,48234.0,48234.0,1.0,48234.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,48234.0,48234.0,1.0,48234.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,48234.0,48234.0,1.0,48234.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,48234.0,48234.0,1.0,48234.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,48234.0,48234.0,1.0,48234.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,48234.0,48234.0,1.0,48234.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,49902.0,49902.0,1.0,49902.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,49902.0,49902.0,1.0,49902.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,49902.0,49902.0,1.0,49902.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,49902.0,49902.0,1.0,49902.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,49902.0,49902.0,1.0,49902.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,49902.0,49902.0,1.0,49902.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,aww,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,48044.0,48044.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,48044.0,48044.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,48044.0,48044.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,48044.0,48044.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,48044.0,48044.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,aww,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,48044.0,48044.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NCHW,TVM,Fallback,RV32GC,0,-,ROM code,53250.0,53252.0,1.0000376,53252.0,1.0000376
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NHWC,TVM,Fallback,RV32GC,0,-,ROM code,44158.0,44160.0,1.0000453,44158.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,53242.0,53240.0,0.99996245,53242.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,53240.0,53240.0,1.0,53242.0,1.0000376
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,53240.0,53240.0,1.0,53242.0,1.0000376
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,53242.0,53242.0,1.0,53242.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,53240.0,53242.0,1.0000376,53240.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,53242.0,53240.0,0.99996245,53240.0,0.99996245
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,44158.0,44160.0,1.0000453,44158.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,44158.0,44158.0,1.0,44158.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,44160.0,44158.0,0.9999547,44160.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,44160.0,44160.0,1.0,44160.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,44158.0,44158.0,1.0,44158.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,44160.0,44162.0,1.0000453,44158.0,0.9999547
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,ROM code,46792.0,46792.0,1.0,46792.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,ROM code,46504.0,46504.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,46792.0,46792.0,1.0,46792.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,46792.0,46792.0,1.0,46792.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,46792.0,46792.0,1.0,46792.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,46792.0,46792.0,1.0,46792.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,46792.0,46792.0,1.0,46792.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,46792.0,46792.0,1.0,46792.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,48816.0,48816.0,1.0,48816.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,48816.0,48816.0,1.0,48816.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,48816.0,48816.0,1.0,48816.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,48816.0,48816.0,1.0,48816.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,48816.0,48816.0,1.0,48816.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,48816.0,48816.0,1.0,48816.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,resnet,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,46504.0,46504.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,46504.0,46504.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,46504.0,46504.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,46504.0,46504.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,46504.0,46504.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,resnet,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,46504.0,46504.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NCHW,TVM,Fallback,RV32GC,0,-,ROM code,41666.0,41666.0,1.0,41666.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NHWC,TVM,Fallback,RV32GC,0,-,ROM code,41666.0,41666.0,1.0,41666.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,41654.0,41654.0,1.0,41654.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,ROM code,40990.0,40990.0,1.0,40996.0,1.0001464
+tvm,gcc,s,spike_rv32,tvmaot,toycar,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,ROM code,40996.0,40996.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,40996.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,40996.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,40990.0,0.9998537
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,40996.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,40996.0,40990.0,0.9998537,40996.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,40996.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,41914.0,41920.0,1.0001432,41920.0,1.0001432
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,41914.0,41920.0,1.0001432,41920.0,1.0001432
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,41914.0,41920.0,1.0001432,41920.0,1.0001432
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,41920.0,41920.0,1.0,41914.0,0.9998569
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,41914.0,41920.0,1.0001432,41920.0,1.0001432
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,41920.0,41920.0,1.0,41920.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,toycar,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,40996.0,40990.0,0.9998537,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,40996.0,40996.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,toycar,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,40990.0,40996.0,1.0001464,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NCHW,TVM,Fallback,RV32GC,0,-,ROM code,77206.0,77208.0,1.0000259,77206.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NHWC,TVM,Fallback,RV32GC,0,-,ROM code,56762.0,56762.0,1.0,56762.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,77112.0,77112.0,1.0,77114.0,1.000026
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,77112.0,77112.0,1.0,77114.0,1.000026
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,77114.0,77112.0,0.9999741,77112.0,0.9999741
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,77112.0,77112.0,1.0,77112.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,77114.0,77112.0,0.9999741,77112.0,0.9999741
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NCHW,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,77112.0,77112.0,1.0,77112.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,56762.0,56762.0,1.0,56762.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,56760.0,56762.0,1.0000353,56762.0,1.0000353
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,56762.0,56762.0,1.0,56762.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,56762.0,56762.0,1.0,56762.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,56762.0,56762.0,1.0,56762.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,TVM,Fallback,RV32GCV,0,Loop+SLP,ROM code,56760.0,56762.0,1.0000353,56762.0,1.0000353
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NHWC,muRISCV-NN,Scalar,RV32GC,0,-,ROM code,52122.0,52122.0,1.0,52122.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,0,NHWC,muRISCV-NN,Vector (Portable),RV32GC,0,-,ROM code,52230.0,52230.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,52122.0,52122.0,1.0,52122.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,52122.0,52122.0,1.0,52122.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,52122.0,52122.0,1.0,52122.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,52122.0,52122.0,1.0,52122.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,52122.0,52122.0,1.0,52122.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,muRISCV-NN,Scalar,RV32GCV,0,Loop+SLP,ROM code,52122.0,52122.0,1.0,52122.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,54094.0,54094.0,1.0,54094.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,54094.0,54094.0,1.0,54094.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,54094.0,54094.0,1.0,54094.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,54094.0,54094.0,1.0,54094.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,54094.0,54094.0,1.0,54094.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,muRISCV-NN,Vector,RV32GCV,0,-,ROM code,54094.0,54094.0,1.0,54094.0,1.0
+tvm,gcc,s,spike_rv32,tvmaot,vww,128,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,52230.0,52230.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,256,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,52230.0,52230.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,512,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,52230.0,52230.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,1024,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,52230.0,52230.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,2048,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,52230.0,52230.0,1.0,,
+tvm,gcc,s,spike_rv32,tvmaot,vww,4096,NHWC,muRISCV-NN,Vector (Portable),RV32GCV,0,Loop+SLP,ROM code,52230.0,52230.0,1.0,,
