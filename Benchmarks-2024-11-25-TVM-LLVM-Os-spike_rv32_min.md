@@ -58,8 +58,8 @@
 
 |  Cycles (Speedup) | Total ROM (rel.) | Total RAM (rel.) | VLEN |  Layout |  Kernels    | Mode | Arch | Unroll | Auto-Vectorization |
 | -----------------:|-----------------:| ----------------:| ----:|  ------ |  --------- | ---- | ---- | ---- | -------------------|
-| `-` <br>( ?x ) | `148940` <br>( 1.187 ) | `59492` <br>( 3.098 ) | 0 |  NCHW | TVM | Fallback | RV32IM | 0 | - |
-| `-` <br>( ?x ) | `139508` <br>( 1.112 ) | `59492` <br>( 3.098 ) | 0 |  NHWC | TVM | Fallback | RV32IM | 0 | - |
+| `29341873.0` <br>( 0.5x ) | `148940` <br>( 1.187 ) | `59492` <br>( 3.098 ) | 0 |  NCHW | TVM | Fallback | RV32IM | 0 | - |
+| `24953197.0` <br>( 0.6x ) | `139508` <br>( 1.112 ) | `59492` <br>( 3.098 ) | 0 |  NHWC | TVM | Fallback | RV32IM | 0 | - |
 | `-` <br>( ?x ) | `143968` <br>( 1.147 ) | `59492` <br>( 3.098 ) | 128 |  NCHW | TVM | Fallback | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `-` <br>( ?x ) | `143968` <br>( 1.147 ) | `59492` <br>( 3.098 ) | 256 |  NCHW | TVM | Fallback | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `-` <br>( ?x ) | `143968` <br>( 1.147 ) | `59492` <br>( 3.098 ) | 512 |  NCHW | TVM | Fallback | RV32IM_ZVE64X | 0 | Loop+SLP |
@@ -72,8 +72,8 @@
 | `-` <br>( ?x ) | `140820` <br>( 1.122 ) | `59492` <br>( 3.098 ) | 1024 |  NHWC | TVM | Fallback | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `-` <br>( ?x ) | `140820` <br>( 1.122 ) | `59492` <br>( 3.098 ) | 2048 |  NHWC | TVM | Fallback | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `-` <br>( ?x ) | `140820` <br>( 1.122 ) | `59492` <br>( 3.098 ) | 4096 |  NHWC | TVM | Fallback | RV32IM_ZVE64X | 0 | Loop+SLP |
-| `-` <br>( **Base** ) | `125468` <br>( **Base** ) | `19204` <br>( **Base** ) | 0 |  NHWC | muRISCV-NN | Scalar | RV32IM | 0 | - |
-| `-` <br>( ?x ) | `124228` <br>( 0.99 ) | `23668` <br>( 1.232 ) | 0 |  NHWC | muRISCV-NN | Vector (Portable) | RV32IM | 0 | - |
+| `15106764.0` <br>( **Base** ) | `125468` <br>( **Base** ) | `19204` <br>( **Base** ) | 0 |  NHWC | muRISCV-NN | Scalar | RV32IM | 0 | - |
+| `14538885.0` <br>( 1.0x ) | `124228` <br>( 0.99 ) | `23668` <br>( 1.232 ) | 0 |  NHWC | muRISCV-NN | Vector (Portable) | RV32IM | 0 | - |
 | `-` <br>( ?x ) | `128428` <br>( 1.024 ) | `19204` <br>( 1.0 ) | 128 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `-` <br>( ?x ) | `128428` <br>( 1.024 ) | `19204` <br>( 1.0 ) | 256 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |
 | `-` <br>( ?x ) | `128428` <br>( 1.024 ) | `19204` <br>( 1.0 ) | 512 |  NHWC | muRISCV-NN | Scalar | RV32IM_ZVE64X | 0 | Loop+SLP |

@@ -62,7 +62,7 @@
 | `24905657.0` <br>( 0.6x ) | `105418` <br>( 1.136 ) | `59444` <br>( 3.094 ) | 0 |  NHWC | TVM | Fallback | RV32GC | 0 | - |
 | `6062412.0` <br>( 2.5x ) | `108746` <br>( 1.172 ) | `59444` <br>( 3.094 ) | 128 |  NCHW | TVM | Fallback | RV32GCV | 0 | Loop+SLP |
 | `6062412.0` <br>( 2.5x ) | `108746` <br>( 1.172 ) | `59444` <br>( 3.094 ) | 256 |  NCHW | TVM | Fallback | RV32GCV | 0 | Loop+SLP |
-| `6062412.0` <br>( 2.5x ) | `108746` <br>( 1.172 ) | `59444` <br>( 3.094 ) | 512 |  NCHW | TVM | Fallback | RV32GCV | 0 | Loop+SLP |
+| `6062414.0` <br>( 2.5x ) | `108754` <br>( 1.172 ) | `59444` <br>( 3.094 ) | 512 |  NCHW | TVM | Fallback | RV32GCV | 0 | Loop+SLP |
 | `6062412.0` <br>( 2.5x ) | `108746` <br>( 1.172 ) | `59444` <br>( 3.094 ) | 1024 |  NCHW | TVM | Fallback | RV32GCV | 0 | Loop+SLP |
 | `6062412.0` <br>( 2.5x ) | `108746` <br>( 1.172 ) | `59444` <br>( 3.094 ) | 2048 |  NCHW | TVM | Fallback | RV32GCV | 0 | Loop+SLP |
 | `6062412.0` <br>( 2.5x ) | `108746` <br>( 1.172 ) | `59444` <br>( 3.094 ) | 4096 |  NCHW | TVM | Fallback | RV32GCV | 0 | Loop+SLP |
