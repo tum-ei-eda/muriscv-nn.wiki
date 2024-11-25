@@ -1,4 +1,36 @@
 <details open>
+  <summary><b>2024-11-25</b></summary>
+  <ul>
+    <li>TVM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32#20241125-tvm-tvmaot-gcc-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32_min#20241125-tvm-tvmaot-gcc-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+        </ul>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32#20241125-tvm-tvmaot-llvm-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32_min#20241125-tvm-tvmaot-llvm-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+        </ul>
+      </ul>
+    </ul>
+  </ul>
+</details>
+<details>
   <summary><b>2024-11-21</b></summary>
   <ul>
     <li>TFLM</li>

@@ -1,4 +1,28 @@
 <details>
+  <summary><b>2024-11-25</b></summary>
+  <ul>
+    <li>TVM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+      </ul>
+    </ul>
+  </ul>
+</details>
+<details>
   <summary><b>2024-11-21</b></summary>
   <ul>
     <li>TFLM</li>
