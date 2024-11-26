@@ -1,0 +1,217 @@
+Framework,Toolchain,Optimize,Target,Backend,Model,VLEN,Layout,Kernels,Mode,Arch,Unroll,AutoVectorize,Metric,Value (B),Value (C1),Value (C1) [rel.],Value (C2),Value (C2) [rel.]
+tflm,gcc,s,spike_rv64,tflmi,aww,0,-,TFLM,Reference,RV64GC,0,-,ROM code,67438.0,65518.0,0.9715294,65518.0,0.9715294
+tflm,gcc,s,spike_rv64,tflmi,aww,0,-,TFLM,Reference,RV64GC,0,-,Run Cycles,155383020.0,165487710.0,1.0650308,165487710.0,1.0650308
+tflm,gcc,s,spike_rv64,tflmi,aww,0,-,muRISCV-NN,Scalar,RV64GC,0,-,ROM code,87704.0,85946.0,0.9799553,85946.0,0.9799553
+tflm,gcc,s,spike_rv64,tflmi,aww,0,-,muRISCV-NN,Scalar,RV64GC,0,-,Run Cycles,17212142.0,18655014.0,1.0838287,18655014.0,1.0838287
+tflm,gcc,s,spike_rv64,tflmi,aww,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,ROM code,87408.0,85686.0,0.9802993,85686.0,0.9802993
+tflm,gcc,s,spike_rv64,tflmi,aww,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,Run Cycles,17484460.0,18613814.0,1.0645919,18613814.0,1.0645919
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67758.0,65520.0,0.9669707,65520.0,0.9669707
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,155383040.0,165487710.0,1.0650307,165487710.0,1.0650307
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88146.0,86784.0,0.9845484,86784.0,0.9845484
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,17212162.0,18665492.0,1.0844362,18665492.0,1.0844362
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90854.0,87446.0,0.96248925,87446.0,0.96248925
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,7107395.0,4190488.0,0.5895955,4190488.0,0.5895955
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87850.0,86524.0,0.9849061,86524.0,0.9849061
+tflm,gcc,s,spike_rv64,tflmi,aww,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,17484480.0,18614048.0,1.064604,18614048.0,1.064604
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67744.0,65520.0,0.96717054,65520.0,0.96717054
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,155383040.0,165487710.0,1.0650307,165487710.0,1.0650307
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88132.0,86784.0,0.98470473,86784.0,0.98470473
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,17212162.0,18665492.0,1.0844362,18665492.0,1.0844362
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90854.0,87446.0,0.96248925,87446.0,0.96248925
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,4854221.0,2919968.0,0.60153174,2919968.0,0.60153174
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87836.0,86524.0,0.9850631,86524.0,0.9850631
+tflm,gcc,s,spike_rv64,tflmi,aww,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,17484480.0,18614048.0,1.064604,18614048.0,1.064604
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67744.0,65520.0,0.96717054,65520.0,0.96717054
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,155383040.0,165487710.0,1.0650307,165487710.0,1.0650307
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88132.0,86784.0,0.98470473,86784.0,0.98470473
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,17212162.0,18665492.0,1.0844362,18665492.0,1.0844362
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90854.0,87446.0,0.96248925,87446.0,0.96248925
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,3618303.0,2230048.0,0.6163243,2230048.0,0.6163243
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87836.0,86524.0,0.9850631,86524.0,0.9850631
+tflm,gcc,s,spike_rv64,tflmi,aww,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,17484480.0,18614048.0,1.064604,18614048.0,1.064604
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67744.0,65520.0,0.96717054,65520.0,0.96717054
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,155383040.0,165487710.0,1.0650307,165487710.0,1.0650307
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88132.0,86784.0,0.98470473,86784.0,0.98470473
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,17212162.0,18665492.0,1.0844362,18665492.0,1.0844362
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90854.0,87446.0,0.96248925,87446.0,0.96248925
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,3577712.0,2187720.0,0.6114858,2187720.0,0.6114858
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87836.0,86524.0,0.9850631,86524.0,0.9850631
+tflm,gcc,s,spike_rv64,tflmi,aww,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,17484480.0,18614048.0,1.064604,18614048.0,1.064604
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67744.0,65520.0,0.96717054,65520.0,0.96717054
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,155383040.0,165487710.0,1.0650307,165487710.0,1.0650307
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88132.0,86784.0,0.98470473,86784.0,0.98470473
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,17212162.0,18665492.0,1.0844362,18665492.0,1.0844362
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90854.0,87446.0,0.96248925,87446.0,0.96248925
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,3577712.0,2187720.0,0.6114858,2187720.0,0.6114858
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87836.0,86524.0,0.9850631,86524.0,0.9850631
+tflm,gcc,s,spike_rv64,tflmi,aww,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,17484480.0,18614048.0,1.064604,18614048.0,1.064604
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67744.0,65520.0,0.96717054,65520.0,0.96717054
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,155383040.0,165487710.0,1.0650307,165487710.0,1.0650307
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88132.0,86784.0,0.98470473,86784.0,0.98470473
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,17212162.0,18665492.0,1.0844362,18665492.0,1.0844362
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90854.0,87446.0,0.96248925,87446.0,0.96248925
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,3579577.0,2189585.0,0.6116882,2189585.0,0.6116882
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87836.0,86524.0,0.9850631,86524.0,0.9850631
+tflm,gcc,s,spike_rv64,tflmi,aww,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,17484480.0,18614048.0,1.064604,18614048.0,1.064604
+tflm,gcc,s,spike_rv64,tflmi,resnet,0,-,TFLM,Reference,RV64GC,0,-,ROM code,69220.0,67146.0,0.9700376,67146.0,0.9700376
+tflm,gcc,s,spike_rv64,tflmi,resnet,0,-,TFLM,Reference,RV64GC,0,-,Run Cycles,650569660.0,696989440.0,1.0713525,696989440.0,1.0713525
+tflm,gcc,s,spike_rv64,tflmi,resnet,0,-,muRISCV-NN,Scalar,RV64GC,0,-,ROM code,82434.0,80552.0,0.97716963,80552.0,0.97716963
+tflm,gcc,s,spike_rv64,tflmi,resnet,0,-,muRISCV-NN,Scalar,RV64GC,0,-,Run Cycles,83908220.0,88720230.0,1.0573485,88720230.0,1.0573485
+tflm,gcc,s,spike_rv64,tflmi,resnet,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,ROM code,82156.0,80296.0,0.9773601,80296.0,0.9773601
+tflm,gcc,s,spike_rv64,tflmi,resnet,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,Run Cycles,78077440.0,78425870.0,1.0044626,78425870.0,1.0044626
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,69476.0,67140.0,0.9663769,67140.0,0.9663769
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,650564900.0,696989440.0,1.0713603,696989440.0,1.0713603
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,83032.0,81118.0,0.9769486,81118.0,0.9769486
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,83921550.0,88715340.0,1.0571223,88715340.0,1.0571223
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,86828.0,83016.0,0.9560971,83016.0,0.9560971
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,28299062.0,15636328.0,0.55253875,15636328.0,0.55253875
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,82754.0,80862.0,0.977137,80862.0,0.977137
+tflm,gcc,s,spike_rv64,tflmi,resnet,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,78076870.0,78415864.0,1.0043417,78415864.0,1.0043417
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,69484.0,67140.0,0.9662656,67140.0,0.9662656
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,650564900.0,696989440.0,1.0713603,696989440.0,1.0713603
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,82822.0,81118.0,0.9794257,81118.0,0.9794257
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,83913240.0,88715340.0,1.057227,88715340.0,1.057227
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,86828.0,83016.0,0.9560971,83016.0,0.9560971
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,17518778.0,9955144.0,0.5682556,9955144.0,0.5682556
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,82544.0,80862.0,0.97962296,80862.0,0.97962296
+tflm,gcc,s,spike_rv64,tflmi,resnet,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,78081740.0,78415864.0,1.0042791,78415864.0,1.0042791
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,69484.0,67140.0,0.9662656,67140.0,0.9662656
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,650564900.0,696989440.0,1.0713603,696989440.0,1.0713603
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,82822.0,81118.0,0.9794257,81118.0,0.9794257
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,83913240.0,88715340.0,1.057227,88715340.0,1.057227
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,86828.0,83016.0,0.9560971,83016.0,0.9560971
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,12603772.0,7364408.0,0.5843019,7364408.0,0.5843019
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,82544.0,80862.0,0.97962296,80862.0,0.97962296
+tflm,gcc,s,spike_rv64,tflmi,resnet,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,78081740.0,78415864.0,1.0042791,78415864.0,1.0042791
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,69484.0,67140.0,0.9662656,67140.0,0.9662656
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,650564900.0,696989440.0,1.0713603,696989440.0,1.0713603
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,82822.0,81118.0,0.9794257,81118.0,0.9794257
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,83913240.0,88715340.0,1.057227,88715340.0,1.057227
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,86828.0,83016.0,0.9560971,83016.0,0.9560971
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,10207669.0,6102209.0,0.59780633,6102209.0,0.59780633
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,82544.0,80862.0,0.97962296,80862.0,0.97962296
+tflm,gcc,s,spike_rv64,tflmi,resnet,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,78081740.0,78415864.0,1.0042791,78415864.0,1.0042791
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,69484.0,67140.0,0.9662656,67140.0,0.9662656
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,650564900.0,696989440.0,1.0713603,696989440.0,1.0713603
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,82822.0,81118.0,0.9794257,81118.0,0.9794257
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,83913240.0,88715340.0,1.057227,88715340.0,1.057227
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,86828.0,83016.0,0.9560971,83016.0,0.9560971
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,8414765.0,5157857.0,0.6129532,5157857.0,0.6129532
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,82544.0,80862.0,0.97962296,80862.0,0.97962296
+tflm,gcc,s,spike_rv64,tflmi,resnet,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,78081740.0,78415864.0,1.0042791,78415864.0,1.0042791
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,69484.0,67140.0,0.9662656,67140.0,0.9662656
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,650564900.0,696989440.0,1.0713603,696989440.0,1.0713603
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,82822.0,81118.0,0.9794257,81118.0,0.9794257
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,83913240.0,88715340.0,1.057227,88715340.0,1.057227
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,86828.0,83016.0,0.9560971,83016.0,0.9560971
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,7935922.0,4906170.0,0.6182231,4906170.0,0.6182231
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,82544.0,80862.0,0.97962296,80862.0,0.97962296
+tflm,gcc,s,spike_rv64,tflmi,resnet,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,78081740.0,78415864.0,1.0042791,78415864.0,1.0042791
+tflm,gcc,s,spike_rv64,tflmi,toycar,0,-,TFLM,Reference,RV64GC,0,-,ROM code,51574.0,49366.0,0.9571877,49366.0,0.9571877
+tflm,gcc,s,spike_rv64,tflmi,toycar,0,-,TFLM,Reference,RV64GC,0,-,Run Cycles,3863842.0,3872016.0,1.0021155,3872016.0,1.0021155
+tflm,gcc,s,spike_rv64,tflmi,toycar,0,-,muRISCV-NN,Scalar,RV64GC,0,-,ROM code,56358.0,54222.0,0.96209943,54222.0,0.96209943
+tflm,gcc,s,spike_rv64,tflmi,toycar,0,-,muRISCV-NN,Scalar,RV64GC,0,-,Run Cycles,1958295.0,1948441.0,0.99496806,1948441.0,0.99496806
+tflm,gcc,s,spike_rv64,tflmi,toycar,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,ROM code,56362.0,54226.0,0.9621021,54226.0,0.9621021
+tflm,gcc,s,spike_rv64,tflmi,toycar,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,Run Cycles,3574779.0,3564896.0,0.99723536,3564896.0,0.99723536
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,51754.0,49358.0,0.95370406,49358.0,0.95370406
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,3863851.0,3872016.0,1.0021132,3872016.0,1.0021132
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,56656.0,54254.0,0.9576038,54254.0,0.9576038
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,1944951.0,1948531.0,1.0018407,1948531.0,1.0018407
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,59552.0,55638.0,0.9342759,55638.0,0.9342759
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,2466306.0,2201640.0,0.89268726,2201640.0,0.89268726
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,56660.0,54258.0,0.9576068,54258.0,0.9576068
+tflm,gcc,s,spike_rv64,tflmi,toycar,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,3561394.0,3564986.0,1.0010086,3564986.0,1.0010086
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,51740.0,49358.0,0.95396215,49358.0,0.95396215
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,3863851.0,3872016.0,1.0021132,3872016.0,1.0021132
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,56642.0,54254.0,0.95784044,54254.0,0.95784044
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,1944951.0,1948531.0,1.0018407,1948531.0,1.0018407
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,59552.0,55638.0,0.9342759,55638.0,0.9342759
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,2231978.0,2083272.0,0.93337476,2083272.0,0.93337476
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,56646.0,54258.0,0.9578434,54258.0,0.9578434
+tflm,gcc,s,spike_rv64,tflmi,toycar,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,3561371.0,3564986.0,1.0010151,3564986.0,1.0010151
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,51740.0,49358.0,0.95396215,49358.0,0.95396215
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,3863851.0,3872016.0,1.0021132,3872016.0,1.0021132
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,56642.0,54254.0,0.95784044,54254.0,0.95784044
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,1944951.0,1948531.0,1.0018407,1948531.0,1.0018407
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,59552.0,55638.0,0.9342759,55638.0,0.9342759
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,2114814.0,2024088.0,0.9570998,2024088.0,0.9570998
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,56646.0,54258.0,0.9578434,54258.0,0.9578434
+tflm,gcc,s,spike_rv64,tflmi,toycar,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,3561371.0,3564986.0,1.0010151,3564986.0,1.0010151
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,51740.0,49358.0,0.95396215,49358.0,0.95396215
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,3863851.0,3872016.0,1.0021132,3872016.0,1.0021132
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,56642.0,54254.0,0.95784044,54254.0,0.95784044
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,1944951.0,1948531.0,1.0018407,1948531.0,1.0018407
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,59552.0,55638.0,0.9342759,55638.0,0.9342759
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,2056772.0,1994832.0,0.9698849,1994832.0,0.9698849
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,56646.0,54258.0,0.9578434,54258.0,0.9578434
+tflm,gcc,s,spike_rv64,tflmi,toycar,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,3561371.0,3564986.0,1.0010151,3564986.0,1.0010151
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,51740.0,49358.0,0.95396215,49358.0,0.95396215
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,3863851.0,3872016.0,1.0021132,3872016.0,1.0021132
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,56642.0,54254.0,0.95784044,54254.0,0.95784044
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,1944951.0,1948531.0,1.0018407,1948531.0,1.0018407
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,59552.0,55638.0,0.9342759,55638.0,0.9342759
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,2051352.0,1991148.0,0.97065157,1991148.0,0.97065157
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,56646.0,54258.0,0.9578434,54258.0,0.9578434
+tflm,gcc,s,spike_rv64,tflmi,toycar,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,3561371.0,3564986.0,1.0010151,3564986.0,1.0010151
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,51740.0,49358.0,0.95396215,49358.0,0.95396215
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,3863851.0,3872016.0,1.0021132,3872016.0,1.0021132
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,56642.0,54254.0,0.95784044,54254.0,0.95784044
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,1944951.0,1948531.0,1.0018407,1948531.0,1.0018407
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,59552.0,55638.0,0.9342759,55638.0,0.9342759
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,2047642.0,1989264.0,0.97149014,1989264.0,0.97149014
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,56646.0,54258.0,0.9578434,54258.0,0.9578434
+tflm,gcc,s,spike_rv64,tflmi,toycar,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,3561371.0,3564986.0,1.0010151,3564986.0,1.0010151
+tflm,gcc,s,spike_rv64,tflmi,vww,0,-,TFLM,Reference,RV64GC,0,-,ROM code,67440.0,65520.0,0.97153026,65520.0,0.97153026
+tflm,gcc,s,spike_rv64,tflmi,vww,0,-,TFLM,Reference,RV64GC,0,-,Run Cycles,438462080.0,466677300.0,1.0643505,466677300.0,1.0643505
+tflm,gcc,s,spike_rv64,tflmi,vww,0,-,muRISCV-NN,Scalar,RV64GC,0,-,ROM code,87706.0,85948.0,0.97995573,85948.0,0.97995573
+tflm,gcc,s,spike_rv64,tflmi,vww,0,-,muRISCV-NN,Scalar,RV64GC,0,-,Run Cycles,51260364.0,55398884.0,1.0807353,55398884.0,1.0807353
+tflm,gcc,s,spike_rv64,tflmi,vww,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,ROM code,87410.0,85688.0,0.9802997,85688.0,0.9802997
+tflm,gcc,s,spike_rv64,tflmi,vww,0,-,muRISCV-NN,Vector (Portable),RV64GC,0,-,Run Cycles,52975760.0,56360936.0,1.0639005,56360936.0,1.0639005
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67760.0,65522.0,0.96697164,65522.0,0.96697164
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,438462200.0,466677300.0,1.0643501,466677300.0,1.0643501
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88148.0,86786.0,0.9845487,86786.0,0.9845487
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,51260348.0,55403600.0,1.0808276,55403600.0,1.0808276
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90856.0,87448.0,0.9624901,87448.0,0.9624901
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,22898336.0,13887867.0,0.60650116,13887867.0,0.60650116
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87852.0,86526.0,0.98490644,86526.0,0.98490644
+tflm,gcc,s,spike_rv64,tflmi,vww,128,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,52970660.0,56366748.0,1.0641127,56366748.0,1.0641127
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67746.0,65522.0,0.9671715,65522.0,0.9671715
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,438462200.0,466677300.0,1.0643501,466677300.0,1.0643501
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88134.0,86786.0,0.9847051,86786.0,0.9847051
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,51260450.0,55403600.0,1.0808256,55403600.0,1.0808256
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90856.0,87448.0,0.9624901,87448.0,0.9624901
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,16945676.0,10553803.0,0.62280214,10553803.0,0.62280214
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87838.0,86526.0,0.98506343,86526.0,0.98506343
+tflm,gcc,s,spike_rv64,tflmi,vww,256,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,52970660.0,56366748.0,1.0641127,56366748.0,1.0641127
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67746.0,65522.0,0.9671715,65522.0,0.9671715
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,438462200.0,466677300.0,1.0643501,466677300.0,1.0643501
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88134.0,86786.0,0.9847051,86786.0,0.9847051
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,51260450.0,55403600.0,1.0808256,55403600.0,1.0808256
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90856.0,87448.0,0.9624901,87448.0,0.9624901
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,14661770.0,9262323.0,0.63173294,9262323.0,0.63173294
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87838.0,86526.0,0.98506343,86526.0,0.98506343
+tflm,gcc,s,spike_rv64,tflmi,vww,512,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,52970660.0,56366748.0,1.0641127,56366748.0,1.0641127
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67746.0,65522.0,0.9671715,65522.0,0.9671715
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,438462200.0,466677300.0,1.0643501,466677300.0,1.0643501
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88134.0,86786.0,0.9847051,86786.0,0.9847051
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,51260450.0,55403600.0,1.0808256,55403600.0,1.0808256
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90856.0,87448.0,0.9624901,87448.0,0.9624901
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,13757196.0,8757095.0,0.6365465,8757095.0,0.6365465
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87838.0,86526.0,0.98506343,86526.0,0.98506343
+tflm,gcc,s,spike_rv64,tflmi,vww,1024,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,52970660.0,56366748.0,1.0641127,56366748.0,1.0641127
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67746.0,65522.0,0.9671715,65522.0,0.9671715
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,438462200.0,466677300.0,1.0643501,466677300.0,1.0643501
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88134.0,86786.0,0.9847051,86786.0,0.9847051
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,51260450.0,55403600.0,1.0808256,55403600.0,1.0808256
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90856.0,87448.0,0.9624901,87448.0,0.9624901
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,13680116.0,8708229.0,0.63656104,8708229.0,0.63656104
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87838.0,86526.0,0.98506343,86526.0,0.98506343
+tflm,gcc,s,spike_rv64,tflmi,vww,2048,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,52970660.0,56366748.0,1.0641127,56366748.0,1.0641127
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,ROM code,67746.0,65522.0,0.9671715,65522.0,0.9671715
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,TFLM,Reference,RV64GCV,0,Loop+SLP,Run Cycles,438462200.0,466677300.0,1.0643501,466677300.0,1.0643501
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,ROM code,88134.0,86786.0,0.9847051,86786.0,0.9847051
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,muRISCV-NN,Scalar,RV64GCV,0,Loop+SLP,Run Cycles,51260450.0,55403600.0,1.0808256,55403600.0,1.0808256
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,ROM code,90856.0,87448.0,0.9624901,87448.0,0.9624901
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,muRISCV-NN,Vector,RV64GCV,0,-,Run Cycles,13681981.0,8710094.0,0.63661057,8710094.0,0.63661057
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,ROM code,87838.0,86526.0,0.98506343,86526.0,0.98506343
+tflm,gcc,s,spike_rv64,tflmi,vww,4096,-,muRISCV-NN,Vector (Portable),RV64GCV,0,Loop+SLP,Run Cycles,52970660.0,56366748.0,1.0641127,56366748.0,1.0641127

@@ -1,30 +1,197 @@
 <details open>
-  <summary><b>2024-11-25</b></summary>
+  <summary><b>2024-11-26</b></summary>
   <ul>
-    <li>TVM</li>
+    <li>TFLM</li>
     <ul>
       <li>GCC</li>
       <ul>
-        <li>Os</li>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
         <ul>
-          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32#20241125-tvm-tvmaot-gcc-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32#20241126-tflm-tflmi-gcc-o3-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32#20241126-tflm-tflmi-gcc-o3-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32#20241126-tflm-tflmi-gcc-o3-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32#20241126-tflm-tflmi-gcc-o3-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
         </ul>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
         <ul>
-          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32_min#20241125-tvm-tvmaot-gcc-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32_min#20241126-tflm-tflmi-gcc-o3-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32_min#20241126-tflm-tflmi-gcc-o3-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32_min#20241126-tflm-tflmi-gcc-o3-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32_min#20241126-tflm-tflmi-gcc-o3-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv64#20241126-tflm-tflmi-gcc-o3-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv64#20241126-tflm-tflmi-gcc-o3-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv64#20241126-tflm-tflmi-gcc-o3-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv64#20241126-tflm-tflmi-gcc-o3-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32#20241126-tflm-tflmi-gcc-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32#20241126-tflm-tflmi-gcc-os-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32#20241126-tflm-tflmi-gcc-os-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32#20241126-tflm-tflmi-gcc-os-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32_min#20241126-tflm-tflmi-gcc-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32_min#20241126-tflm-tflmi-gcc-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32_min#20241126-tflm-tflmi-gcc-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32_min#20241126-tflm-tflmi-gcc-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv64#20241126-tflm-tflmi-gcc-os-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv64#20241126-tflm-tflmi-gcc-os-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv64#20241126-tflm-tflmi-gcc-os-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv64#20241126-tflm-tflmi-gcc-os-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
         </ul>
       </ul>
       <li>LLVM</li>
       <ul>
-        <li>Os</li>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
         <ul>
-          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32#20241125-tvm-tvmaot-llvm-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32#20241126-tflm-tflmi-llvm-o3-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32#20241126-tflm-tflmi-llvm-o3-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32#20241126-tflm-tflmi-llvm-o3-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32#20241126-tflm-tflmi-llvm-o3-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
         </ul>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
         <ul>
-          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32_min#20241125-tvm-tvmaot-llvm-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32_min#20241126-tflm-tflmi-llvm-o3-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32_min#20241126-tflm-tflmi-llvm-o3-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32_min#20241126-tflm-tflmi-llvm-o3-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32_min#20241126-tflm-tflmi-llvm-o3-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv64#20241126-tflm-tflmi-llvm-o3-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv64#20241126-tflm-tflmi-llvm-o3-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv64#20241126-tflm-tflmi-llvm-o3-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv64#20241126-tflm-tflmi-llvm-o3-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32#20241126-tflm-tflmi-llvm-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32#20241126-tflm-tflmi-llvm-os-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32#20241126-tflm-tflmi-llvm-os-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32#20241126-tflm-tflmi-llvm-os-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32_min#20241126-tflm-tflmi-llvm-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32_min#20241126-tflm-tflmi-llvm-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32_min#20241126-tflm-tflmi-llvm-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32_min#20241126-tflm-tflmi-llvm-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv64#20241126-tflm-tflmi-llvm-os-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv64#20241126-tflm-tflmi-llvm-os-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv64#20241126-tflm-tflmi-llvm-os-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv64#20241126-tflm-tflmi-llvm-os-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+      </ul>
+    </ul>
+    <li>TVM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32#20241126-tvm-tvmaot-gcc-o3-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32#20241126-tvm-tvmaot-gcc-o3-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32#20241126-tvm-tvmaot-gcc-o3-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32#20241126-tvm-tvmaot-gcc-o3-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32_min#20241126-tvm-tvmaot-gcc-o3-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32_min#20241126-tvm-tvmaot-gcc-o3-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32_min#20241126-tvm-tvmaot-gcc-o3-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32_min#20241126-tvm-tvmaot-gcc-o3-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv64#20241126-tvm-tvmaot-gcc-o3-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv64#20241126-tvm-tvmaot-gcc-o3-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv64#20241126-tvm-tvmaot-gcc-o3-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv64#20241126-tvm-tvmaot-gcc-o3-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32#20241126-tvm-tvmaot-gcc-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32#20241126-tvm-tvmaot-gcc-os-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32#20241126-tvm-tvmaot-gcc-os-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32#20241126-tvm-tvmaot-gcc-os-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32_min#20241126-tvm-tvmaot-gcc-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32_min#20241126-tvm-tvmaot-gcc-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32_min#20241126-tvm-tvmaot-gcc-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32_min#20241126-tvm-tvmaot-gcc-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv64#20241126-tvm-tvmaot-gcc-os-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv64#20241126-tvm-tvmaot-gcc-os-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv64#20241126-tvm-tvmaot-gcc-os-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv64#20241126-tvm-tvmaot-gcc-os-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32#20241126-tvm-tvmaot-llvm-o3-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32#20241126-tvm-tvmaot-llvm-o3-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32#20241126-tvm-tvmaot-llvm-o3-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32#20241126-tvm-tvmaot-llvm-o3-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32_min#20241126-tvm-tvmaot-llvm-o3-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32_min#20241126-tvm-tvmaot-llvm-o3-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32_min#20241126-tvm-tvmaot-llvm-o3-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32_min#20241126-tvm-tvmaot-llvm-o3-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv64#20241126-tvm-tvmaot-llvm-o3-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv64#20241126-tvm-tvmaot-llvm-o3-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv64#20241126-tvm-tvmaot-llvm-o3-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv64#20241126-tvm-tvmaot-llvm-o3-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32#20241126-tvm-tvmaot-llvm-os-spike_rv32-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32#20241126-tvm-tvmaot-llvm-os-spike_rv32-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32#20241126-tvm-tvmaot-llvm-os-spike_rv32-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32#20241126-tvm-tvmaot-llvm-os-spike_rv32-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32_min#20241126-tvm-tvmaot-llvm-os-spike_rv32_min-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32_min#20241126-tvm-tvmaot-llvm-os-spike_rv32_min-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32_min#20241126-tvm-tvmaot-llvm-os-spike_rv32_min-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32_min#20241126-tvm-tvmaot-llvm-os-spike_rv32_min-vww">Visual Wake Words</a> (vww)</li>
+        </ul>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <ul>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv64#20241126-tvm-tvmaot-llvm-os-spike_rv64-aww">Audio Wake Words</a> (aww)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv64#20241126-tvm-tvmaot-llvm-os-spike_rv64-resnet">Image Classification</a> (resnet)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv64#20241126-tvm-tvmaot-llvm-os-spike_rv64-toycar">Anomaly Detection</a> (toycar)</li>
+          <li><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv64#20241126-tvm-tvmaot-llvm-os-spike_rv64-vww">Visual Wake Words</a> (vww)</li>
         </ul>
       </ul>
     </ul>

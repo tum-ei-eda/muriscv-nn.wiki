@@ -1,22 +1,77 @@
 <details>
-  <summary><b>2024-11-25</b></summary>
+  <summary><b>2024-11-26</b></summary>
   <ul>
-    <li>TVM</li>
+    <li>TFLM</li>
     <ul>
       <li>GCC</li>
       <ul>
-        <li>Os</li>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
         <br>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <br>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-GCC-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
         <br>
       </ul>
       <li>LLVM</li>
       <ul>
-        <li>Os</li>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
         <br>
-        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-25-TVM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <br>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TFLM-LLVM-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <br>
+      </ul>
+    </ul>
+    <li>TVM</li>
+    <ul>
+      <li>GCC</li>
+      <ul>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <br>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-GCC-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <br>
+      </ul>
+      <li>LLVM</li>
+      <ul>
+        <li>O3</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-O3-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
+        <br>
+        <li>Os</li>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32">Spike (RV32)</a> (spike_rv32)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv32_min">Spike (RV32, Embedded)</a> (spike_rv32_min)</b>
+        <br>
+        <b><a href="https://github.com/tum-ei-eda/muriscv-nn/wiki/Benchmarks-2024-11-26-TVM-LLVM-Os-spike_rv64">Spike (RV64)</a> (spike_rv64)</b>
         <br>
       </ul>
     </ul>
